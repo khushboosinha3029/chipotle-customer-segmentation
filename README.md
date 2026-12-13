@@ -18,15 +18,23 @@ A class survey of quick-service restaurant customers (anonymous, people are iden
 
 ## The 3 segments
 
-1. **Impulsive Value Seekers**
-2. **Demanding Disciplined Spenders**
-3. **Easygoing Taste-First Planners**
+All three value taste most and mostly first heard of Chipotle through word of mouth.
 
-The workbook's *Profiles* sheet shows each segment's average answers.
+| Segment | Share | In short |
+|---|---|---|
+| **Impulsive Value Seekers** | 31% | Care most about price and healthy options; least control over spending |
+| **Demanding Disciplined Spenders** | 33% | Youngest group; rate everything as very important but watch spending closely |
+| **Easygoing Taste-First Planners** | 36% | Care less about extras, plan ahead, prefer local and healthy food |
 
 ## Recommendation
 
-Target the highest-earning segment, using **loyalty rewards, value bundles and a referral program**.
+**Target the Easygoing Taste-First Planners.** They are the largest and highest-earning group (about $45K) and already visit Chipotle most often (0.57 visits in 3 months vs about 0.3), yet they rate Chipotle lowest on every attribute, so they have the most room to grow. Their favourite alternatives are In-N-Out and El Pollo Loco; Chipotle can stand out with fresh, locally sourced, customizable meals.
+
+**Marketing mix:**
+- **Product:** local, seasonal items to improve variety
+- **Price:** value bundles and loyalty rewards (price is their weakest rating)
+- **Place:** more order-ahead pickup and catering for convenience
+- **Promotion:** a referral program and better storefront visibility (a third first noticed Chipotle walking by); skip billboards
 
 ## Files
 
